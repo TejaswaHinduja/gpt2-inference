@@ -1,4 +1,8 @@
 
+void loadvocab(){
+
+}
+
 
 
 int main(){
